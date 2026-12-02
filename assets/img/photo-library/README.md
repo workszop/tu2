@@ -1,6 +1,6 @@
 # vet-eye photo library
 
-Ten AI-generated illustrative photographs, prepared 13 November 2026. Each WebP is 1536 × 1024 pixels (3:2). Original PNGs remain in `/home/andrzey/.codex/generated_images/01a1d43b-8935-7293-9da8-36ce9ce85476/`.
+Thirteen AI-generated illustrative photographs: ten prepared 13 November 2026, three (11–13) added 2 December 2026. Each WebP is 1536 × 1024 pixels (3:2). Original PNGs remain in `/home/andrzey/.codex/generated_images/01a1d43b-8935-7293-9da8-36ce9ce85476/`.
 
 These are fictional scenes, not photographs of vet-eye employees, facilities, customers or products. Do not use them as customer endorsements, evidence of manufacturing capability, diagnostic examples, or exact product imagery. Keep the existing product packshots. A veterinary reviewer should approve procedural imagery before public use. Small incidental equipment markings can occur in generated imagery; inspect at final crop size.
 
@@ -16,6 +16,9 @@ These are fictional scenes, not photographs of vet-eye employees, facilities, cu
 | [08 Quality control](/home/andrzey/workshop/tu2/assets/img/photo-library/08-quality-control.webp) | Illustrative quality section | Technician testing an ultrasound probe on a laboratory phantom | Specjalistka testuje głowicę USG na fantomie laboratoryjnym | 48% 50% |
 | [09 Vet consultation](/home/andrzey/workshop/tu2/assets/img/photo-library/09-vet-consultation.webp) | Clinical communication article | Veterinarian talking with a dog owner beside a relaxed beagle | Lekarka weterynarii rozmawia z opiekunką spokojnego beagla | 55% 55% |
 | [10 Support](/home/andrzey/workshop/tu2/assets/img/photo-library/10-support.webp) | Contact supporting image | Support specialist wearing a headset at a laptop | Specjalistka wsparcia w zestawie słuchawkowym przy laptopie | 62% 45% |
+| [11 Probes](/home/andrzey/workshop/tu2/assets/img/photo-library/11-probes.webp) | Technology, transducers section | Linear, convex and phased-array ultrasound transducers side by side | Głowice USG obok siebie: liniowa, konweksowa i sektorowa | 50% 50% |
+| [12 Echo Doppler](/home/andrzey/workshop/tu2/assets/img/photo-library/12-echo-doppler.webp) | Technology, Doppler section | Veterinarian scanning a dog; the monitor shows blood flow in red and blue | Lekarka weterynarii bada psa; monitor pokazuje przepływ krwi na czerwono i niebiesko | 55% 50% |
+| [13 Doppler screen](/home/andrzey/workshop/tu2/assets/img/photo-library/13-doppler-screen.webp) | Technology, Doppler section; caption it as an illustration | Ultrasound monitor with a colour Doppler box showing red and blue flow | Monitor aparatu USG z ramką dopplera kolorowego, w której widać czerwony i niebieski przepływ | 50% 45% |
 
 ## Integration notes
 

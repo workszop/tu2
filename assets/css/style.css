@@ -38,6 +38,10 @@
   --error: light-dark(#b3261e, #ff8a80);
   --facebook: light-dark(#3b5998, #8ea6dc);
   --twitter: light-dark(#127cc0, #6cc4f7);
+  --flow-red: light-dark(#c62828, #ff7b6e);
+  --flow-red-soft: light-dark(#fdecea, #3a1c1a);
+  --flow-blue: light-dark(#1d4ed8, #7fb0ff);
+  --flow-blue-soft: light-dark(#e8effd, #16233f);
   --shadow: 0 1px 2px rgb(0 0 0 / .06), 0 16px 36px -16px rgb(15 20 22 / .28);
 
   --size-small: .875rem;
@@ -298,6 +302,49 @@ ul { padding: 0; }
 .map { position: relative; height: 320px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--bg-soft); }
 .map iframe { width: 100%; height: 100%; border: 0; display: block; }
 .map .btn { position: absolute; top: 12px; right: 12px; box-shadow: var(--shadow); }
+
+/* ─── Technology page ─── */
+.page-lead { margin-top: 20px; }
+.intro { max-width: 68ch; font-size: 1.125rem; }
+.facts { margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--line); }
+.facts .stat-num { font-size: clamp(2rem, 1.6rem + 1.6vw, 3rem); }
+.grid.align-center { align-items: center; }
+.block, .cards-grid + .block { margin-top: var(--gap); }
+.block-title { margin: var(--gap) 0 20px; }
+.media img { width: 100%; border-radius: var(--radius); }
+.media figcaption, .chart-note { margin-top: 12px; font-size: var(--size-small); line-height: 1.5; color: var(--text-muted); }
+.info-card { padding: 28px; }
+.info-card p { line-height: 1.6; }
+.chart-grid { display: grid; gap: 24px; margin-top: var(--gap); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 768px) { .chart-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.chart-card { padding: 24px 24px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.chart-card.diagram { margin-top: var(--gap); }
+/* On phones the diagram keeps a readable size and scrolls sideways. */
+.chart-card.diagram { overflow-x: auto; }
+.diagram .chart { min-width: 560px; }
+.chart-title { font: 600 1.0625rem/1.35 var(--font-heading); color: var(--text-strong); }
+.chart-sub { margin-top: 2px; font-size: var(--size-small); color: var(--text-muted); }
+.chart { display: block; width: 100%; height: auto; margin-top: 12px; overflow: visible; font-family: var(--font-body); }
+.chart .grid { stroke: var(--line); stroke-width: 1; }
+.chart .axis { stroke: var(--line-strong); stroke-width: 1; }
+.chart .series { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.chart .dot { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
+.chart .val { font-size: 12px; font-weight: 600; fill: var(--text-strong); }
+.chart .tick, .chart .axis-title { font-size: 11.5px; fill: var(--text-muted); }
+.diagram .chart .val { font-size: 14px; }
+.diagram .chart .tick { font-size: 13px; }
+.chart .skin { stroke: var(--line-strong); stroke-width: 2; stroke-dasharray: 2 6; stroke-linecap: round; }
+.chart .probe { fill: var(--text-strong); }
+.chart .beam { stroke: var(--text-muted); stroke-width: 2; stroke-dasharray: 7 6; }
+.chart .angle { fill: none; stroke: var(--text-strong); stroke-width: 1.5; }
+.chart .vessel { stroke-width: 1.5; }
+.chart .vessel-red { fill: var(--flow-red-soft); stroke: var(--flow-red); }
+.chart .vessel-blue { fill: var(--flow-blue-soft); stroke: var(--flow-blue); }
+.chart .flow-red { stroke: var(--flow-red); stroke-width: 2.5; }
+.chart .flow-blue { stroke: var(--flow-blue); stroke-width: 2.5; }
+.chart .flow-red-fill { fill: var(--flow-red); }
+.chart .flow-blue-fill { fill: var(--flow-blue); }
+.formula { font-weight: 500; color: var(--text); text-align: center; }
 
 /* ─── Not found ─── */
 .not-found { display: grid; justify-items: center; gap: 20px; text-align: center; padding: clamp(48px, 10vw, 120px) var(--gutter); }
