@@ -73,7 +73,7 @@ const T = {
     'products.metaTitle': 'Produkty | vet-eye',
     'products.metaDesc': 'Ultrasonografy weterynaryjne: vet pro-key 75, vet portable 15 i vet pro 70.',
     'products.title': 'Ultrasonografy stworzone dla lecznic weterynaryjnych',
-    'products.lead': 'Trzy przenośne aparaty i jeden cel: obraz, któremu możesz zaufać, gdziekolwiek jest pacjent.',
+    'products.lead': 'Trzy przenośne aparaty z obrazem, któremu możesz zaufać, gdziekolwiek jest pacjent.',
     'products.proKey': `<p><strong>vet pro-key 75</strong> daje najostrzejszy obraz w naszej ofercie, a przy tym jest trwały, niezawodny i łatwy do utrzymania w czystości.</p>
 <ul>
   <li>Pracuje na opcjonalnym stojaku albo bez niego</li>
@@ -83,7 +83,7 @@ const T = {
   <li>Silikonowa klawiatura uszczelniona aż do krawędzi nie przepuszcza płynów i łatwo ją zdezynfekować</li>
   <li>Gotowy do badania w mniej niż 25 sekund od zimnego startu</li>
 </ul>`,
-    'products.portable': '<p><strong>vet portable 15</strong> to obraz z najwyższej półki w aparacie, który łatwo zabrać na każdą wizytę. Zaprojektowaliśmy go z myślą o jak najwyższej skuteczności diagnostycznej, gdziekolwiek jest pacjent.</p>',
+    'products.portable': '<p><strong>vet portable 15</strong> to obraz z najwyższej półki w aparacie, który łatwo zabrać na każdą wizytę. Zaprojektowaliśmy go tak, żeby dało się na nim skutecznie diagnozować także poza gabinetem.</p>',
     'products.pro70': '<p><strong>vet pro 70</strong> jest przenośny, w pełni cyfrowy i sterowany programowo, więc dopasujesz go do swojej lecznicy. Wybierasz konfigurację i zestaw funkcji, a aparat wyświetla obrazy wysokiej rozdzielczości w czasie rzeczywistym.</p>',
 
     // ─── Ultrasonography ───
@@ -101,7 +101,7 @@ const T = {
   <li>śledzionę</li>
   <li>naczynia krwionośne jamy brzusznej</li>
 </ul>
-<p>Pod kontrolą USG lekarze weterynarii wprowadzają też cienką igłę w zmienioną chorobowo tkankę, żeby pobrać materiał do biopsji.</p>
+<p>Pod kontrolą USG lekarze weterynarii wprowadzają też cienką igłę w zmienioną chorobowo tkankę i pobierają z niej próbkę komórek do badań laboratoryjnych (biopsja igłowa).</p>
 <h3>Co pomaga rozpoznać</h3>
 <ul>
   <li>ból brzucha</li>
@@ -109,8 +109,7 @@ const T = {
   <li>powiększenie narządu jamy brzusznej</li>
   <li>kamienie w nerkach lub pęcherzu moczowym</li>
   <li>zespolenia wrotno-oboczne</li>
-</ul>
-<p>W biopsji igłowej pobiera się z narządu próbkę komórek do badań laboratoryjnych.</p>`,
+</ul>`,
     'ultrasonography.learnTitle': 'Zasada działania',
     'ultrasonography.learnText': 'Na stronie o technologii wyjaśniamy, jak działa obrazowanie ultrasonograficzne.',
     'ultrasonography.learnButton': 'Czytaj o technologii',
@@ -129,7 +128,7 @@ const T = {
 <p>Ultrasonograf weterynaryjny z podstawowym zestawem głowic kosztuje średnio od 18 000 do 30 000 dolarów. Cena zależy od tego, czy aparat jest przenośny, czy stacjonarny, od liczby i rodzaju głowic oraz od dodatkowych funkcji oprogramowania, na przykład wbudowanych modułów, które podpowiadają na bieżąco w trakcie badania.</p>
 <p>To duży wydatek i wielu lekarzy się przed nim waha. Najnowsze dane Uniwersytetu Illinois i American Animal Hospital Association (AAHA) pokazują jednak, że w większości lecznic USG od razu zaczyna przynosić przychód.</p>
 <h3>Ile przynosi badanie</h3>
-<p>Stawka za badanie USG zależy od konkretnej procedury, ale nawet przy ostrożnych szacunkach większość lecznic zaczyna na nim zarabiać od razu. AAHA przeanalizowała dane z 2015 roku i wyliczyła, że średnia cena badania jamy brzusznej wynosi:</p>
+<p>Stawka za badanie USG zależy od konkretnej procedury. AAHA przeanalizowała dane z 2015 roku i wyliczyła, że średnia cena badania jamy brzusznej wynosi:</p>
 <ul>
   <li>275 dolarów w dużych miastach</li>
   <li>231 dolarów w miasteczkach</li>
@@ -141,7 +140,7 @@ const T = {
 <p><strong>Więcej klientów z polecenia</strong><br>Właściciele zwierząt ufają lekarzowi, który pracuje najnowocześniejszymi metodami. USG ma tyle zastosowań, że okazji do wyjaśnienia, jak działa i co daje ich zwierzęciu, nie zabraknie. Zadowoleni klienci polecają lecznicę znajomym, rodzinie i współpracownikom.</p>
 <p><strong>Wyspecjalizowane nisze</strong><br>USG jest niezbędne w opiece nad zwierzętami w ogrodach zoologicznych, ssakami morskimi, końmi i przeżuwaczami. Z przenośnym ultrasonografem możesz oferować usługi także w tych niszach.</p>
 <h3>Wniosek</h3>
-<p>Większości lekarzy weterynarii USG od razu podnosi przychody i nawet przy ostrożnych szacunkach zakup ultrasonografu to rozsądna inwestycja. Lecznica, która oferuje USG, zyskuje nowe źródła przychodu, a do tego lojalnych klientów i polecenia.</p>`,
+<p>Nawet przy ostrożnych szacunkach zakup ultrasonografu to dla większości lecznic rozsądna inwestycja. Lecznica, która oferuje USG, zyskuje nowe źródła przychodu, a do tego lojalnych klientów i polecenia.</p>`,
 
     // ─── Technology ───
     'technology.metaTitle': 'Technologia | vet-eye',
@@ -248,16 +247,16 @@ const T = {
     'letter.date': '29 kwietnia 2021',
     'letter.body': `<p>Szanowni Akcjonariusze,</p>
 <p>w roku zakończonym 31 grudnia 2020 r. przychody wzrosły o 27,8% do 16,2 mln USD, a marża brutto zwiększyła się do 66,1% z 56,5% rok wcześniej. Spółka osiągnęła zysk operacyjny w wysokości 0,9 mln USD, podczas gdy w 2019 roku poniosła stratę operacyjną 3,1 mln USD. Zysk netto wyniósł 2,8 mln USD wobec straty netto 2,5 mln USD rok wcześniej. Obejmuje on 2,6 mln USD niepieniężnych zysków z wyceny warrantów i pochodnego zobowiązania z tytułu akcji uprzywilejowanych.</p>
-<p>Wyniki poprawiły się, bo sprzedaż rosła szybciej niż koszty. Koszt własny sprzedaży pozostał na poziomie 5,5 mln USD, więc cały dodatkowy przychód przełożył się na zysk brutto ze sprzedaży, który wzrósł o 49,5% do 10,7 mln USD. Koszty operacyjne spadły o 3,5%, w tym koszty ogólnego zarządu o 11,8%. Jednocześnie zwiększyliśmy wydatki na badania i rozwój o 11,8% do 1,2 mln USD.</p>
+<p>Wyniki poprawiły się, bo sprzedaż rosła szybciej niż koszty. Koszt własny sprzedaży nie zmienił się i wyniósł 5,5 mln USD, więc cały dodatkowy przychód przełożył się na zysk brutto ze sprzedaży, który wzrósł o 49,5% do 10,7 mln USD. Koszty operacyjne spadły o 3,5%, w tym koszty ogólnego zarządu o 11,8%. Jednocześnie zwiększyliśmy wydatki na badania i rozwój o 11,8% do 1,2 mln USD.</p>
 <p>Wzmocniliśmy też bilans. Środki pieniężne wzrosły o 16,6% do 2,8 mln USD, a kapitał własny o 45,0% do 4,1 mln USD. Zobowiązania z tytułu obligacji spadły z 5,9 mln USD do 2,6 mln USD, a odroczona płatność za przejęcie z 1,65 mln USD do 0,45 mln USD. W ciągu roku wyemitowaliśmy akcje uprzywilejowane o wartości 2,5 mln USD.</p>
 <h2>Plany na 2021 rok</h2>
 <p>Z naszych aparatów korzysta codziennie ponad 10 000 lecznic weterynaryjnych, a światowy rynek ultrasonografii weterynaryjnej ma do 2028 roku osiągnąć wartość 488,9 mln USD i rosnąć o 11% rocznie (Grand View Research, Inc.). Nasze najbliższe cele:</p>
 <ul>
-<li><strong>Partnerstwa kliniczne:</strong> poszerzamy współpracę z liderami klinicznymi.</li>
-<li><strong>Ekspansja handlowa:</strong> szukamy partnerów w różnych typach placówek, specjalizacjach i regionach, aby przyspieszyć wdrożenia.</li>
-<li><strong>Innowacje:</strong> dalej inwestujemy w badania i rozwój.</li>
+<li>Poszerzamy współpracę z liderami klinicznymi.</li>
+<li>Szukamy partnerów handlowych w różnych typach placówek, specjalizacjach i regionach, żeby przyspieszyć wdrożenia.</li>
+<li>Dalej inwestujemy w badania i rozwój.</li>
 </ul>
-<p>Zamierzamy też inwestować w sztuczną inteligencję. Widzimy możliwości wykorzystania AI do usprawnienia naszej działalności operacyjnej i lepszej obsługi klientów i będziemy je stopniowo rozwijać.</p>
+<p>Zamierzamy też inwestować w sztuczną inteligencję. Chcemy z jej pomocą sprawniej działać i lepiej obsługiwać klientów, a wprowadzać ją będziemy stopniowo.</p>
 <p>Dziękuję za zainteresowanie naszą spółką, naszymi produktami i usługami.</p>
 <p class="signature">Z poważaniem<br><strong>dr Jan Kot</strong><br>prezes zarządu</p>`,
     'company.presentationHref': 'assets/docs/2020-investor-presentation-pl.pdf?v=47e42e2a',
@@ -296,8 +295,8 @@ const T = {
     'postDatasets.metaTitle': 'Siedem nowych zbiorów danych do trenowania weterynaryjnej AI | vet-eye',
     'postDatasets.metaDesc': 'Siedem niedawno opublikowanych zbiorów danych do trenowania weterynaryjnej AI: zdjęcia rentgenowskie, zapisy kliniczne, opisy przypadków, EKG, pary pytań i odpowiedzi oraz mowa medyczna.',
     'postDatasets.body': `<p>AI wchodzi do weterynarii tymi samymi drogami, którymi wcześniej weszła do medycyny człowieka. Modele czytają zdjęcia rentgenowskie i obrazy USG i wskazują zmiany, którym warto przyjrzeć się drugi raz. Zamieniają podyktowaną wizytę w uporządkowany zapis, wyciągają rozpoznania z notatek pisanych wolnym tekstem i śledzą rytm serca z czujnika, który nosi zwierzę. Lecznica ma dzięki temu mniej papierkowej pracy i drugą parę oczu przy każdym obrazie. Opiekun, który mieszka daleko od specjalisty, szybciej dostaje odpowiedź.</p>
-<p>Przeszkodą rzadko jest sam algorytm. Są nią dane. Model weterynaryjny musi poradzić sobie z wieloma gatunkami i rasami, od dwukilogramowego kota po siedemdziesięciokilogramowego psa, a każdy z nich ma inną anatomię. Dokumentacja powstaje jako wolny tekst, w skrótach przyjętych w danej lecznicy, i zostaje zamknięta w jej systemie. Publicznych zbiorów jest niewiele, większość pochodzi z jednej lecznicy lub kliniki, a ich opisanie zajmuje czas specjalistów. W efekcie wiele opublikowanych modeli trenuje się i testuje na tym samym wąskim źródle i nigdy nie sprawdza na pacjentach z innych miejsc. Tę słabość, obok rozproszonych zbiorów danych i nieprzejrzystych algorytmów, wskazał niedawny <a href="ai-applications-in-veterinary-digital-health.html">przegląd systematyczny</a>.</p>
-<p>Dlatego liczy się każdy dobrze opisany otwarty zbiór. Wspólne dane pozwalają trenować modele na czymś więcej niż własne przypadki, porównywać je na tym samym teście i zobaczyć, gdzie zawodzą, zanim zaufa im lekarz. Poniżej siedem niedawno opublikowanych zbiorów, które warto znać: co zawierają, do czego byśmy ich użyli i jak je zdobyć. Obejmują obrazy, tekst kliniczny, EKG i mowę.</p>
+<p>Przeszkodą są zwykle dane, rzadziej sam algorytm. Model weterynaryjny musi poradzić sobie z wieloma gatunkami i rasami, od dwukilogramowego kota po siedemdziesięciokilogramowego psa, a każdy z nich ma inną anatomię. Dokumentacja powstaje jako wolny tekst, w skrótach przyjętych w danej lecznicy, i zostaje zamknięta w jej systemie. Publicznych zbiorów jest niewiele, większość pochodzi z jednej lecznicy lub kliniki, a ich opisanie zajmuje czas specjalistów. W efekcie wiele opublikowanych modeli trenuje się i testuje na tym samym wąskim źródle i nigdy nie sprawdza na pacjentach z innych miejsc. Tę słabość, obok rozproszonych zbiorów danych i nieprzejrzystych algorytmów, wskazał niedawny <a href="ai-applications-in-veterinary-digital-health.html">przegląd systematyczny</a>.</p>
+<p>Dlatego liczy się każdy dobrze opisany otwarty zbiór. Wspólne dane pozwalają trenować modele na danych spoza własnej lecznicy, porównywać je na tym samym teście i zobaczyć, gdzie zawodzą, zanim zaufa im lekarz. Poniżej opisujemy siedem niedawno opublikowanych zbiorów: co zawierają, do czego byśmy ich użyli i jak je zdobyć. Obejmują obrazy, tekst kliniczny, EKG i mowę.</p>
 <h2><a href="https://zenodo.org/records/23762009" target="_blank" rel="noopener">VetXRay</a></h2>
 <p><strong>Co zawiera:</strong> 9882 zdjęcia rentgenowskie klatki piersiowej psów i kotów. Radiolog oznaczył na nich 17 zmian patologicznych i 5 cech jakości obrazu. W zestawie są też arkusz z etykietami, podział walidacyjny i notatnik do wczytywania danych.</p>
 <p><strong>Do czego byśmy go użyli:</strong> Do trenowania modelu, który wskazuje zmiany w klatce piersiowej albo ocenia, czy zdjęcie nadaje się do opisu. Etykiety dotyczą całego obrazu.</p>
@@ -341,20 +340,20 @@ const T = {
     'postUsg.metaDesc': 'Osiem kroków, dzięki którym badanie USG będzie wygodne dla pacjenta, osoby, która go przytrzymuje, i badającego.',
     'postUsg.body': `<p>W spokojnym, dobrze przygotowanym gabinecie badanie jest łatwiejsze dla pacjenta, dla osoby, która go przytrzymuje, i dla Ciebie. Wystarczy osiem kroków.</p>
 <ol>
-  <li>Zasłoń żaluzje i zgaś światło. Łatwiej wtedy zobaczyć obraz na ekranie ultrasonografu, a w spokojniejszym otoczeniu pacjent łatwiej się rozluźnia i leży nieruchomo.</li>
+  <li>Zasłoń żaluzje i zgaś światło. Obraz na ekranie ultrasonografu jest wtedy lepiej widoczny, a w spokojniejszym otoczeniu pacjent łatwiej się rozluźnia i leży nieruchomo.</li>
   <li>Połóż legowisko weterynaryjne, żeby psu było wygodnie.</li>
   <li>Ułóż psa na prawym boku, na lewym boku albo na grzbiecie (zależnie od badanej okolicy oraz własnych preferencji i doświadczenia).</li>
   <li>Zadbaj o wygodę osoby, która przytrzymuje pacjenta. Jeśli to możliwe i stosowne, podstaw jej krzesło.</li>
   <li>Przytrzymaj pacjenta: jedną ręką chwyć przednie łapy i oprzyj przedramię na jego szyi, a drugą tylne łapy i odciągnij je doogonowo, żeby odsłonić tylną część jamy brzusznej. Przy dużym albo wyjątkowo nerwowym czy agresywnym pacjencie przyda się druga osoba do pomocy (jedna trzyma przód, druga tył).</li>
   <li>Usiądź wygodnie do badania (jeśli to możliwe i stosowne). Łatwiej wtedy skupić się na badaniu, a kark, plecy i nadgarstek mniej się męczą.</li>
-  <li>Ustaw ultrasonograf tak, żeby dobrze widzieć ekran i mieć regulatory w zasięgu ręki. Łatwiej wtedy zmieniać ustawienia: dane pacjenta, preset lub typ badania, częstotliwość, głębokość, wzmocnienie, wzmocnienie zależne od czasu (TGC) i ognisko.</li>
-  <li>Trzymaj głowicę z kciukiem lub palcem wskazującym na znaczniku. Łatwiej wtedy nią manewrować, bo położenie znacznika na głowicy odpowiada znacznikowi na ekranie (zwykle to kropka, strzałka albo inicjały producenta aparatu u góry obrazu USG).</li>
+  <li>Ustaw ultrasonograf tak, żeby dobrze widzieć ekran i mieć regulatory w zasięgu ręki. Szybciej zmienisz wtedy ustawienia: dane pacjenta, preset lub typ badania, częstotliwość, głębokość, wzmocnienie, wzmocnienie zależne od czasu (TGC) i ognisko.</li>
+  <li>Trzymaj głowicę z kciukiem lub palcem wskazującym na znaczniku. Manewrowanie jest prostsze, bo położenie znacznika na głowicy odpowiada znacznikowi na ekranie (zwykle to kropka, strzałka albo inicjały producenta aparatu u góry obrazu USG).</li>
 </ol>
 <p>Teraz Tobie, pacjentowi i osobie, która go przytrzymuje, będzie dużo wygodniej i można zaczynać badanie.</p>`,
 
     'postVet.metaTitle': 'Medycyna weterynaryjna i AI | vet-eye',
     'postVet.metaDesc': 'Jak AI pomaga lekarzom weterynarii w analizie danych, radiografii i diagnostyce.',
-    'postVet.body': `<p>AI dotyka dziś praktycznie każdej dziedziny życia. Pomaga lepiej rozumieć złożone problemy i zwiększa szanse na dobry wynik. W ochronie zdrowia ludzi AI wykorzystuje się w interpretacji obrazów, rozpoznawaniu chorób, monitorowaniu pacjentów, opracowywaniu leków, a nawet w chirurgii robotycznej.</p>
+    'postVet.body': `<p>AI jest dziś obecna w prawie każdej dziedzinie życia: pomaga lepiej rozumieć złożone problemy i zwiększa szanse na dobry wynik. W ochronie zdrowia ludzi AI wykorzystuje się w interpretacji obrazów, rozpoznawaniu chorób, monitorowaniu pacjentów, opracowywaniu leków, a nawet w chirurgii robotycznej.</p>
 <p>Z technologii AI korzystają też lekarze weterynarii i właściciele zwierząt, przede wszystkim w radiografii, triażu i diagnostyce.</p>
 <h2>Analiza danych</h2>
 <p>Dr Krystle Reagan zaznacza, że nie jest informatykiem. Jest internistką weterynaryjną w szpitalu klinicznym Wydziału Weterynarii UC Davis i orędowniczką AI. Współtworzyła algorytm, który wykrywa chorobę Addisona z trafnością ponad 99%.</p>
@@ -366,7 +365,7 @@ const T = {
 <p>„Złoty standard oznacza, że nie mogę postawić diagnozy wcześniej niż po co najmniej 10 dniach choroby. A naprawdę potrzebujemy narzędzia, które pomoże nam powiedzieć właścicielom coś o rokowaniu, kiedy patrzymy na chorego psa i decydujemy, czy zaczynać dializę.</p>
 <p>Mamy nadzieję, że znajdziemy w danych wzorce, które pomogą nam ustalić, czy pies ma leptospirozę. A przynajmniej powiedzieć właścicielowi, że naszym zdaniem jest 80% szans, że to leptospiroza, albo że to bardzo mało prawdopodobne”.</p>
 <h2>Rentgenowski wzrok</h2>
-<p>W radiografii AI też sprawdza się bardzo dobrze. Złożone algorytmy z dużą trafnością rozpoznają wzorce w danych obrazowych.</p>
+<p>AI dobrze sprawdza się też w radiografii, bo algorytmy z dużą trafnością rozpoznają wzorce w danych obrazowych.</p>
 <p>Według szacunków amerykańskiej Narodowej Akademii Medycyny w 2005 roku ukazało się około 100 publikacji naukowych o AI w radiologii, a w 2017 roku było ich już ponad 800.</p>
 <p>„Do zadań, do których obecna technologia AI wydaje się dobrze nadawać, należą: ustalanie priorytetów i śledzenie zmian wymagających szybkiej reakcji, porównywanie obrazów bieżących z wcześniejszymi oraz masowe badania przesiewowe, dzięki którym radiolodzy mogą skupić się na obrazach najprawdopodobniej nieprawidłowych” – napisała akademia w raporcie z 2019 roku. „Z czasem jednak interpretację rutynowych badań obrazowych coraz częściej będą zapewne wykonywać aplikacje AI”.</p>
 <p>Firma Vetology od 2010 roku świadczy tradycyjne usługi teleradiologii weterynaryjnej. Dwa lata temu zaczęła oferować analizę AI zdjęć rentgenowskich klatki piersiowej, serca i płuc u psów. Wyniki są gotowe w ciągu pięciu minut, a trafność ma dorównywać trafności radiologa weterynaryjnego, mówi dr Seth Wallack, założyciel i prezes Vetology, dyplomowany radiolog weterynaryjny.</p>
