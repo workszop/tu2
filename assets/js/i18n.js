@@ -205,6 +205,9 @@ const T = {
     'blog.share': 'Udostępnij wpis:',
     'blog.shareFacebook': 'Udostępnij na Facebooku',
     'blog.shareTwitter': 'Udostępnij na Twitterze',
+    'blog.datasetsTitle': 'Siedem nowych zbiorów danych do trenowania weterynaryjnej AI',
+    'blog.dateDec2': '2 grudnia 2026',
+    'blog.dateDec2Short': '2 gru 2026',
     'blog.dateNov13': '13 listopada 2026',
     'blog.dateNov13Short': '13 lis 2026',
     'blog.codingTitle': 'Dostrajanie modeli bazowych do kodowania rozpoznań w dokumentacji weterynaryjnej',
@@ -224,6 +227,37 @@ const T = {
 <p>Wyniki są lepsze niż we wcześniejszych pracach, a według autorów podobne da się uzyskać także przy skromniejszych zasobach i na modelach nieklinicznych.</p>
 <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12923131" target="_blank" rel="noopener">Przeczytaj artykuł w PubMed Central</a></p>`,
 
+    'postDatasets.metaTitle': 'Siedem nowych zbiorów danych do trenowania weterynaryjnej AI | vet-eye',
+    'postDatasets.metaDesc': 'Siedem niedawno opublikowanych zbiorów danych do trenowania weterynaryjnej AI: zdjęcia rentgenowskie, zapisy kliniczne, opisy przypadków, EKG, pary pytań i odpowiedzi oraz mowa medyczna.',
+    'postDatasets.body': `<p>Dobrych danych treningowych brakuje w weterynaryjnej AI najbardziej. Poniżej siedem niedawno opublikowanych zbiorów, które warto znać: co zawierają, do czego byśmy ich użyli i jak je zdobyć.</p>
+<h2><a href="https://zenodo.org/records/23762009" target="_blank" rel="noopener">VetXRay</a></h2>
+<p><strong>Co zawiera:</strong> 9882 zdjęcia rentgenowskie klatki piersiowej psów i kotów. Radiolog oznaczył na nich 17 zmian patologicznych i 5 cech jakości obrazu. W zestawie są też arkusz z etykietami, podział walidacyjny i notatnik do wczytywania danych.</p>
+<p><strong>Do czego byśmy go użyli:</strong> Do trenowania modelu, który wskazuje zmiany w klatce piersiowej albo ocenia, czy zdjęcie nadaje się do opisu. Etykiety dotyczą całego obrazu.</p>
+<p><strong>Dostęp:</strong> Do pobrania bez ograniczeń. Pięć archiwów ze zdjęciami w aktualnym wydaniu zajmuje łącznie około 38,6 GB.</p>
+<h2><a href="https://huggingface.co/datasets/SAVSNET/PetEVAL" target="_blank" rel="noopener">PetEVAL (University of Liverpool, SAVSNET)</a></h2>
+<p><strong>Co zawiera:</strong> 17 600 opisanych anglojęzycznych zapisów klinicznych z brytyjskich lecznic weterynaryjnych. Autorzy przeznaczyli 11 000 na trening, 1600 na strojenie i 5000 na testy, a każda część ma inny rozkład lecznic.</p>
+<p><strong>Do czego byśmy go użyli:</strong> Do wyszukiwania wzmianek o chorobach, klasyfikowania zespołu objawów opisanego w notatce albo wykrywania danych osobowych do usunięcia. Przyda się zwłaszcza na etapie przetwarzania tekstu w asystencie, który spisuje wizyty.</p>
+<p><strong>Dostęp:</strong> Dostęp po akceptacji. Hugging Face wymaga zalogowania się, udostępnienia danych konta i przyjęcia warunków dostępu.</p>
+<h2><a href="https://data.mendeley.com/datasets/6cjnjmtv2h/1" target="_blank" rel="noopener">Canine and feline urogenital clinical cases</a></h2>
+<p><strong>Co zawiera:</strong> Zanonimizowane przypadki z jednej lecznicy małych zwierząt. Opis przypadku może zawierać wywiad, objawy, rozpoznania różnicowe i ostateczne, wyniki badań krwi i badań obrazowych. Opis repozytorium nie podaje liczby przypadków.</p>
+<p><strong>Do czego byśmy go użyli:</strong> Do prototypu asystenta, który analizuje przypadki: dostaje wywiad, objawy i wyniki badań, a jego odpowiedź porównujemy z zapisanym rozpoznaniem. Pola z rozpoznaniem trzeba wyłączyć z danych wejściowych.</p>
+<p><strong>Dostęp:</strong> Do pobrania bez ograniczeń. Wąski zbiór z jednej lecznicy.</p>
+<h2><a href="https://physionet.org/content/physiozoo/1.0.0/" target="_blank" rel="noopener">PhysioZoo: animal ECG</a></h2>
+<p><strong>Co zawiera:</strong> Surowe zapisy EKG, ręcznie poprawione oznaczenia uderzeń serca i etykiety jakości sygnału. Część dotycząca psów obejmuje 17 zwierząt, 10 871 oznaczonych uderzeń i około 94 minut nagrań.</p>
+<p><strong>Do czego byśmy go użyli:</strong> Do trenowania i oceny wykrywania uderzeń serca, oceny jakości sygnału i obliczeń zmienności rytmu serca. Nagrania obejmują prawidłowy rytm zatokowy, więc mają ograniczoną wartość w diagnostyce arytmii.</p>
+<p><strong>Dostęp:</strong> Do pobrania bez ograniczeń, w formatach WFDB, MATLAB i tekstowym.</p>
+<h2><a href="https://huggingface.co/datasets/viggovet/Veterinary-Med" target="_blank" rel="noopener">viggoVet Veterinary-Med</a></h2>
+<p><strong>Co zawiera:</strong> Pary pytań i odpowiedzi z weterynarii, uporządkowane w 58 kategoriach i 911 dziedzinach. Opublikowany schemat obejmuje pytanie, odpowiedź, dziedzinę i kategorię.</p>
+<p><strong>Do czego byśmy go użyli:</strong> Do badań nad dostrajaniem asystenta, który odpowiada na pytania z weterynarii. Z karty zbioru nie wynika, że każdą odpowiedź sprawdził lekarz.</p>
+<p><strong>Dostęp:</strong> Wymaga zatwierdzenia wniosku.</p>
+<h2><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12357909/" target="_blank" rel="noopener">ADMEDVOICE: Polish medical speech</a></h2>
+<p><strong>Co zawiera:</strong> Prawie 15 godzin nagrań 28 osób, które czytają polskie zwroty medyczne, w tym nazwy leków i chorób, w różnych warunkach nagrywania.</p>
+<p><strong>Do czego byśmy go użyli:</strong> Do trenowania i oceny rozpoznawania mowy polskiej. To praktyczny punkt wyjścia dla słownictwa medycznego i hałasu w gabinecie. Zbiór dotyczy medycyny człowieka i mowy czytanej, więc nadal potrzebny jest osobny test na swobodnych rozmowach w lecznicy weterynaryjnej.</p>
+<p><strong>Dostęp:</strong> Zbiór opisano w ogólnodostępnym artykule w „Scientific Data”, który odsyła do nagrań.</p>
+<h2><a href="https://github.com/perchvet/perch-trapset" target="_blank" rel="noopener">Perch Trap Set: English veterinary dictation</a></h2>
+<p><strong>Co zawiera:</strong> Syntetyczne nagrania weterynaryjne z tekstem wzorcowym. Podstawowy zestaw ma 70 nagrań, w tym 25 przygotowanych tak, by ujawniały błędy w nazwach leków. Dwa dodatkowe zestawy liczą 70 i 30 nagrań.</p>
+<p><strong>Do czego byśmy go użyli:</strong> Jako odłożony zestaw testowy. Sprawdza, czy asystent spisujący wizyty zamienia zwykłe słowo albo imię zwierzęcia na nazwę leku, podstawia podobnie brzmiącą markę albo zapisuje dawkę, której nikt nie podał.</p>
+<p><strong>Dostęp:</strong> Publiczne repozytorium na GitHubie.</p>`,
     'postSurvey.metaTitle': 'Zastosowania AI w cyfrowej weterynarii: przegląd systematyczny | vet-eye',
     'postSurvey.metaDesc': 'Przegląd systematyczny z „Frontiers in Veterinary Science” o tym, jak AI jest używana w cyfrowej weterynarii, od diagnostyki obrazowej po telemedycynę.',
     'postSurvey.body': `<p>Przegląd systematyczny opublikowany we „Frontiers in Veterinary Science” (Sameera Polapragada, 2026) pokazuje, jak AI jest używana w cyfrowej weterynarii: w diagnostyce obrazowej, przewidywaniu chorób, wspomaganiu decyzji klinicznych, monitorowaniu za pomocą urządzeń noszonych i telemedycynie. Obejmuje 22 badania opublikowane w latach 2013–2025, w większości dotyczące psów.</p>
