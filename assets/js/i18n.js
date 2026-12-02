@@ -191,6 +191,7 @@ const T = {
 <li><strong>Ekspansja handlowa:</strong> szukamy partnerów w różnych typach placówek, specjalizacjach i regionach, aby przyspieszyć wdrożenia.</li>
 <li><strong>Innowacje:</strong> dalej inwestujemy w badania i rozwój.</li>
 </ul>
+<p>Zamierzamy też inwestować w sztuczną inteligencję. Widzimy możliwości wykorzystania AI do usprawnienia naszej działalności operacyjnej i lepszej obsługi klientów i będziemy je stopniowo rozwijać.</p>
 <p>Dziękuję za zainteresowanie naszą spółką, naszymi produktami i usługami.</p>
 <p class="signature">Z poważaniem<br><strong>dr Jan Kot</strong><br>prezes zarządu</p>`,
     'letter.docs': 'Dane pochodzą ze zbadanego <a href="../assets/docs/2020_Consolidated_Financial_Statement_VET-EYE.pdf" target="_blank" rel="noopener">skonsolidowanego sprawozdania finansowego za 2020 rok (PDF, po angielsku)</a>.',
