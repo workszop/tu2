@@ -194,7 +194,7 @@ const T = {
 <p>Zamierzamy też inwestować w sztuczną inteligencję. Widzimy możliwości wykorzystania AI do usprawnienia naszej działalności operacyjnej i lepszej obsługi klientów i będziemy je stopniowo rozwijać.</p>
 <p>Dziękuję za zainteresowanie naszą spółką, naszymi produktami i usługami.</p>
 <p class="signature">Z poważaniem<br><strong>dr Jan Kot</strong><br>prezes zarządu</p>`,
-    'company.presentationHref': 'assets/docs/2020-investor-presentation-pl.pdf',
+    'company.presentationHref': 'assets/docs/2020-investor-presentation-pl.pdf?v=ce4cfc59',
     'company.presentation': 'Prezentacja dla inwestorów 2020 (PDF)',
     'company.statement': 'Sprawozdanie finansowe 2020 (PDF)',
     'company.download': 'Pobierz',
