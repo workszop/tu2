@@ -13,6 +13,7 @@ Then open http://localhost:8000/.
 ## Structure
 
 - `*.html`, `company/f/*.html` – page content in English. Every translatable element has a `data-i18n="key"` attribute.
+- `company/ceo-letter.html` – the CEO's letter to shareholders on the 2020 results, linked from the Investor relations block of `company.html`. Its figures come from the 2020 financial statement; update both together.
 - `assets/js/i18n.js` – the dictionary `T`. `T.pl` holds the Polish text for every key; `T.en` holds only the strings that are rendered by JavaScript (mobile drawer, footer, cookie banner).
 - `assets/js/site.js` – renders the mobile drawer, the footer and the cookie banner, and handles the EN/PL switch, the mobile menu and the contact form. The drawer and footer links are copied from the header, so the navigation is defined once per page.
 - The header (`<div id="site-header">`) is static HTML repeated in every page so that it paints before any script runs. When you add or rename a navigation item, change it in all pages; only the link prefix differs (`../../` in `company/f/`, `/` in `404.html`).

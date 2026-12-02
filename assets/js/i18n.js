@@ -172,7 +172,28 @@ const T = {
     'company.valuesText': '<p>Kierujemy się nauką i wspieramy badania, które poprawiają zdrowie i dobrostan zwierząt.</p><p>Stoimy po stronie lekarzy weterynarii, którzy dbają o zdrowie zwierząt.</p><p>Lubimy nowe pomysły i nie boimy się zmian.</p>',
     'company.numbersTitle': 'vet-eye w liczbach',
     'company.investorTitle': 'Relacje inwestorskie',
-    'company.investorLead': 'W 2020 roku vet-eye osiągnęło 16,2 mln dolarów przychodu, o 27,8% więcej niż w 2019 roku. Pełną prezentację i sprawozdanie finansowe znajdziesz poniżej.',
+    'company.investorLead': 'W 2020 roku vet-eye osiągnęło 16,2 mln dolarów przychodu, o 27,8% więcej niż w 2019 roku. List prezesa, pełną prezentację i sprawozdanie finansowe znajdziesz poniżej.',
+    'company.letter': 'List prezesa zarządu',
+    'company.read': 'Czytaj',
+    'letter.metaTitle': 'List prezesa zarządu | vet-eye',
+    'letter.metaDesc': 'Dr Jan Kot, prezes zarządu Vet-Eye S.A., o wynikach za 2020 rok i planach na 2021 rok.',
+    'letter.back': 'Wróć do relacji inwestorskich',
+    'letter.title': 'List prezesa zarządu',
+    'letter.date': '29 kwietnia 2021',
+    'letter.body': `<p>Szanowni Akcjonariusze,</p>
+<p>w roku zakończonym 31 grudnia 2020 r. przychody wzrosły o 27,8% do 16,2 mln USD, a marża brutto zwiększyła się do 66,1% z 56,5% rok wcześniej. Spółka osiągnęła zysk operacyjny w wysokości 0,9 mln USD, podczas gdy w 2019 roku poniosła stratę operacyjną 3,1 mln USD. Zysk netto wyniósł 2,8 mln USD wobec straty netto 2,5 mln USD rok wcześniej. Obejmuje on 2,6 mln USD niepieniężnych zysków z wyceny warrantów i pochodnego zobowiązania z tytułu akcji uprzywilejowanych.</p>
+<p>Wyniki poprawiły się, bo sprzedaż rosła szybciej niż koszty. Koszt własny sprzedaży pozostał na poziomie 5,5 mln USD, więc cały dodatkowy przychód przełożył się na zysk brutto ze sprzedaży, który wzrósł o 49,5% do 10,7 mln USD. Koszty operacyjne spadły o 3,5%, w tym koszty ogólnego zarządu o 11,8%. Jednocześnie zwiększyliśmy wydatki na badania i rozwój o 11,8% do 1,2 mln USD.</p>
+<p>Wzmocniliśmy też bilans. Środki pieniężne wzrosły o 16,6% do 2,8 mln USD, a kapitał własny o 45,0% do 4,1 mln USD. Zobowiązania z tytułu obligacji spadły z 5,9 mln USD do 2,6 mln USD, a odroczona płatność za przejęcie z 1,65 mln USD do 0,45 mln USD. W ciągu roku wyemitowaliśmy akcje uprzywilejowane o wartości 2,5 mln USD.</p>
+<h2>Plany na 2021 rok</h2>
+<p>Z naszych aparatów korzysta codziennie ponad 10 000 lecznic weterynaryjnych, a światowy rynek ultrasonografii weterynaryjnej ma do 2028 roku osiągnąć wartość 488,9 mln USD i rosnąć o 11% rocznie (Grand View Research, Inc.). Nasze najbliższe cele:</p>
+<ul>
+<li><strong>Partnerstwa kliniczne:</strong> poszerzamy współpracę z liderami klinicznymi.</li>
+<li><strong>Ekspansja handlowa:</strong> szukamy partnerów w różnych typach placówek, specjalizacjach i regionach, aby przyspieszyć wdrożenia.</li>
+<li><strong>Innowacje:</strong> dalej inwestujemy w badania i rozwój.</li>
+</ul>
+<p>Dziękuję za zainteresowanie naszą spółką, naszymi produktami i usługami.</p>
+<p class="signature">Z poważaniem<br><strong>dr Jan Kot</strong><br>prezes zarządu</p>`,
+    'letter.docs': 'Dane pochodzą ze zbadanego <a href="../assets/docs/2020_Consolidated_Financial_Statement_VET-EYE.pdf" target="_blank" rel="noopener">skonsolidowanego sprawozdania finansowego za 2020 rok (PDF, po angielsku)</a>.',
     'company.presentationHref': 'assets/docs/2020-investor-presentation-pl.pdf',
     'company.presentation': 'Prezentacja dla inwestorów 2020 (PDF)',
     'company.statement': 'Sprawozdanie finansowe 2020 (PDF)',
