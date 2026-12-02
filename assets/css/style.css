@@ -305,6 +305,7 @@ ul { padding: 0; }
 
 /* ─── Technology page ─── */
 .page-lead { margin-top: 20px; }
+.section.head-tight { padding-bottom: clamp(28px, 3.5vw, 44px); }
 .intro { max-width: 68ch; font-size: 1.125rem; }
 .facts { margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--line); }
 .facts .stat-num { font-size: clamp(2rem, 1.6rem + 1.6vw, 3rem); }
