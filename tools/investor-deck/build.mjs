@@ -98,12 +98,6 @@ const TEXT = {
     coverEyebrow: 'Investor presentation',
     coverTitle: '2020 results',
     coverBy: 'Dr. Jan Kot, President & CEO',
-    safeTitle: 'Safe harbor statement',
-    safeText: [
-      'This presentation includes forward-looking statements within the meaning of the “safe harbor” provisions of the US Private Securities Litigation Reform Act of 1995 that relate to future events or our future financial performance regarding, among other things, the plans, strategies and prospects, both business and financial, of the Company. These statements are based on the beliefs and assumptions of the Company’s management team.',
-      'Although the Company believes that its plans, intentions and expectations reflected in or suggested by these forward-looking statements are reasonable, the Company cannot assure you that it will achieve or realize these plans, intentions or expectations. Forward-looking statements are inherently subject to risks, uncertainties and assumptions.',
-      'Generally, statements that are not historical facts, including statements concerning possible or assumed future actions, business strategies, events or results of operations, are forward-looking statements. These statements may be preceded by, followed by or include the words “believes,” “estimates,” “expects,” “projects,” “forecasts,” “may,” “will,” “should,” “seeks,” “plans,” “scheduled,” “anticipates” or “intends” or similar expressions. The forward-looking statements are based on projections prepared by, and are the responsibility of, the Company’s management.',
-    ],
     glanceEyebrow: 'Highlights',
     glanceTitle: '2020 at a glance',
     glanceLead: 'Revenue grew by more than a quarter and the company moved from an operating loss to an operating profit.',
@@ -187,12 +181,6 @@ const TEXT = {
     coverEyebrow: 'Prezentacja dla inwestorów',
     coverTitle: 'Wyniki za 2020 rok',
     coverBy: 'dr Jan Kot, prezes zarządu',
-    safeTitle: 'Zastrzeżenie prawne',
-    safeText: [
-      'Niniejsza prezentacja zawiera stwierdzenia dotyczące przyszłości w rozumieniu przepisów o „bezpiecznej przystani” (safe harbor) amerykańskiej ustawy Private Securities Litigation Reform Act z 1995 roku. Odnoszą się one do przyszłych zdarzeń lub przyszłych wyników finansowych Spółki, w tym do jej planów, strategii i perspektyw biznesowych i finansowych. Stwierdzenia te opierają się na przekonaniach i założeniach zarządu Spółki.',
-      'Spółka uważa, że plany, zamiary i oczekiwania wyrażone w tych stwierdzeniach są uzasadnione, ale nie może zapewnić, że zostaną zrealizowane. Stwierdzenia dotyczące przyszłości z natury wiążą się z ryzykiem, niepewnością i założeniami.',
-      'Za stwierdzenia dotyczące przyszłości uznaje się co do zasady wszystkie stwierdzenia, które nie odnoszą się do faktów historycznych, w tym te o możliwych lub zakładanych przyszłych działaniach, strategiach biznesowych, zdarzeniach lub wynikach działalności. Mogą im towarzyszyć słowa takie jak „uważa”, „szacuje”, „oczekuje”, „prognozuje”, „może”, „powinien”, „dąży”, „planuje”, „przewiduje” czy „zamierza” albo podobne wyrażenia. Stwierdzenia dotyczące przyszłości opierają się na projekcjach przygotowanych przez zarząd Spółki, który ponosi za nie odpowiedzialność.',
-    ],
     glanceEyebrow: 'Najważniejsze liczby',
     glanceTitle: 'Rok 2020 w skrócie',
     glanceLead: 'Przychody wzrosły o ponad jedną czwartą, a spółka przeszła od straty operacyjnej do zysku operacyjnego.',
@@ -384,11 +372,7 @@ function buildSlides(lang) {
       <div class="over"><p class="logo">vet-eye</p>
       <div style="margin-top:auto;margin-bottom:auto"><p class="eyebrow">${t.coverEyebrow}</p><h1>${t.coverTitle}</h1><p class="lead">${t.coverBy}</p></div></div></section>`,
 
-    // 2. Safe harbor
-    `<section class="slide soft">${head('Vet-Eye S.A.', t.safeTitle)}
-      <div class="body" style="font-size:16.5px;line-height:1.55;gap:14px;max-width:1040px">${t.safeText.map((p) => `<p>${p}</p>`).join('')}</div></section>`,
-
-    // 3. Highlights
+    // 2. Highlights
     `<section class="slide">${head(t.glanceEyebrow, t.glanceTitle)}<p class="lead">${t.glanceLead}</p>
       <div class="body"><div class="kpis ${lang}">
         ${kpi(f.money(FIG.revenue[0]), t.revenue, f.change(FIG.revenue) + ' ' + t.versus)}
@@ -397,7 +381,7 @@ function buildSlides(lang) {
         ${kpi(f.money(FIG.net[0]), t.netIncome, f.money(FIG.net[1]) + ' ' + t.in2019)}
       </div><p class="source">${t.source}</p></div></section>`,
 
-    // 4. What we do
+    // 3. What we do
     `<section class="slide">${head(t.aboutEyebrow, t.aboutTitle)}
       <div class="split"><div><p class="lead" style="margin-top:0">${t.aboutLead}</p>
         <div class="facts"><div><p class="fact-num">2</p><p class="fact-label">${t.sites}</p></div>
@@ -405,7 +389,7 @@ function buildSlides(lang) {
         <div><p class="fact-num">${t.clinicsNumber}</p><p class="fact-label">${t.clinics}</p></div></div></div>
         <img src="${photo('07-engineering')}" alt=""></div></section>`,
 
-    // 5. Products
+    // 4. Products
     `<section class="slide soft">${head(t.productsEyebrow, t.productsTitle)}
       <div class="body"><div class="cards">
         <div class="card"><div class="plate"><img src="${image('img/vet-pro-key-75.webp')}" alt=""></div><div class="text"><h3>vet pro-key 75</h3><p>${t.productProKey}</p></div></div>
@@ -413,25 +397,25 @@ function buildSlides(lang) {
         <div class="card"><div class="plate"><img src="${image('img/vet-pro-70.webp')}" alt=""></div><div class="text"><h3>vet pro 70</h3><p>${t.productPro70}</p></div></div>
       </div></div></section>`,
 
-    // 6. Market
+    // 5. Market
     `<section class="slide dark">${head(t.marketEyebrow, t.marketTitle)}
       <div class="split"><div><p class="big-num ${lang}">${t.marketSizeNumber}</p><p class="lead" style="margin-top:14px">${t.marketSize}</p>
         <div class="facts" style="margin-top:30px"><div><p class="fact-num">11%</p><p class="fact-label" style="max-width:none">${t.marketGrowth}</p></div></div>
         <p class="source" style="color:var(--on-dark-muted)">${t.marketSource}</p></div>
         <img src="${photo('02-dog-ultrasound')}" alt=""></div></section>`,
 
-    // 7. Growth chart
+    // 6. Growth chart
     `<section class="slide">${head(t.growthEyebrow, t.growthTitle)}
       <div class="body"><div class="chart">${bars(FIG.revenue, t.revenue)}${bars(FIG.gross, t.grossProfit)}</div>
       <p class="source" style="font-size:17px;color:var(--text)">${text(t.growthNote)} <span style="color:var(--muted)">(${t.unitNote})</span></p></div></section>`,
 
-    // 8. Income statement
+    // 7. Income statement
     `<section class="slide">${head(t.incomeEyebrow, t.incomeTitle)}
       <div class="body" style="margin-top:18px"><table><thead><tr><th>${t.unitNote}</th><th>2020</th><th>2019</th><th>${t.change}</th></tr></thead><tbody>
         ${row('revenue')}${row('cogs')}${row('gross', 'total')}${row('salesMarketing')}${row('research')}${row('admin')}${row('stockComp')}${row('depreciation')}${row('opex')}${row('operating', 'total')}${row('net', 'total')}
       </tbody></table><p class="source" style="margin-top:12px">${text(t.incomeNote)} ${t.source}</p></div></section>`,
 
-    // 9. Balance sheet
+    // 8. Balance sheet
     `<section class="slide soft">${head(t.balanceEyebrow, t.balanceTitle)}
       <div class="body"><div class="kpis ${lang}">
         ${kpi(f.money(FIG.cash[0]), t.cash, f.change(FIG.cash) + ' ' + t.versus)}
@@ -440,7 +424,7 @@ function buildSlides(lang) {
         ${kpi(f.money(FIG.assets[0]), t.assets, f.change(FIG.assets) + ' ' + t.versus)}
       </div><div style="margin-top:30px">${points(text(t.balancePoints), 'small')}</div><p class="source">${t.source}</p></div></section>`,
 
-    // 10. Goals
+    // 9. Goals
     `<section class="slide">${head(t.goalsEyebrow, t.goalsTitle)}
       <div class="body"><div class="cards">
         <div class="card"><img class="cover" src="${photo('06-clinical-training')}" alt=""><div class="text"><h3>${t.goal1}</h3><p>${t.goal1Text}</p></div></div>
@@ -448,11 +432,11 @@ function buildSlides(lang) {
         <div class="card"><img class="cover" src="${photo('08-quality-control')}" alt=""><div class="text"><h3>${t.goal3}</h3><p>${text(t.goal3Text)}</p></div></div>
       </div></div></section>`,
 
-    // 11. Summary
+    // 10. Summary
     `<section class="slide">${head(t.summaryEyebrow, t.summaryTitle)}
       <div class="split" style="grid-template-columns:1.15fr 1fr">${points(text(t.summaryPoints))}<img src="${photo('03-cat-care')}" alt=""></div></section>`,
 
-    // 12. Thank you
+    // 11. Thank you
     `<section class="slide dark"><img class="bg" src="${photo('10-support')}" alt="" style="object-position:70% 30%"><div class="shade" style="background:linear-gradient(90deg, rgb(15 20 22 / .96) 0%, rgb(15 20 22 / .82) 40%, rgb(15 20 22 / .1) 78%)"></div>
       <div class="over"><p class="logo">vet-eye</p>
       <div style="margin-top:auto;margin-bottom:auto"><h1>${t.thanks}</h1><p class="eyebrow" style="margin:36px 0 6px">${t.contact}</p><p class="lead" style="margin-top:0;color:var(--on-dark)">${t.contactName}</p></div></div></section>`,

@@ -194,7 +194,7 @@ const T = {
 <p>Zamierzamy też inwestować w sztuczną inteligencję. Widzimy możliwości wykorzystania AI do usprawnienia naszej działalności operacyjnej i lepszej obsługi klientów i będziemy je stopniowo rozwijać.</p>
 <p>Dziękuję za zainteresowanie naszą spółką, naszymi produktami i usługami.</p>
 <p class="signature">Z poważaniem<br><strong>dr Jan Kot</strong><br>prezes zarządu</p>`,
-    'company.presentationHref': 'assets/docs/2020-investor-presentation-pl.pdf?v=ce4cfc59',
+    'company.presentationHref': 'assets/docs/2020-investor-presentation-pl.pdf?v=47e42e2a',
     'company.presentation': 'Prezentacja dla inwestorów 2020 (PDF)',
     'company.statement': 'Sprawozdanie finansowe 2020 (PDF)',
     'company.download': 'Pobierz',
@@ -229,7 +229,9 @@ const T = {
 
     'postDatasets.metaTitle': 'Siedem nowych zbiorów danych do trenowania weterynaryjnej AI | vet-eye',
     'postDatasets.metaDesc': 'Siedem niedawno opublikowanych zbiorów danych do trenowania weterynaryjnej AI: zdjęcia rentgenowskie, zapisy kliniczne, opisy przypadków, EKG, pary pytań i odpowiedzi oraz mowa medyczna.',
-    'postDatasets.body': `<p>Dobrych danych treningowych brakuje w weterynaryjnej AI najbardziej. Poniżej siedem niedawno opublikowanych zbiorów, które warto znać: co zawierają, do czego byśmy ich użyli i jak je zdobyć.</p>
+    'postDatasets.body': `<p>AI wchodzi do weterynarii tymi samymi drogami, którymi wcześniej weszła do medycyny człowieka. Modele czytają zdjęcia rentgenowskie i obrazy USG i wskazują zmiany, którym warto przyjrzeć się drugi raz. Zamieniają podyktowaną wizytę w uporządkowany zapis, wyciągają rozpoznania z notatek pisanych wolnym tekstem i śledzą rytm serca z czujnika, który nosi zwierzę. Lecznica ma dzięki temu mniej papierkowej pracy i drugą parę oczu przy każdym obrazie. Opiekun, który mieszka daleko od specjalisty, szybciej dostaje odpowiedź.</p>
+<p>Przeszkodą rzadko jest sam algorytm. Są nią dane. Model weterynaryjny musi poradzić sobie z wieloma gatunkami i rasami, od dwukilogramowego kota po siedemdziesięciokilogramowego psa, a każdy z nich ma inną anatomię. Dokumentacja powstaje jako wolny tekst, w skrótach przyjętych w danej lecznicy, i zostaje zamknięta w jej systemie. Publicznych zbiorów jest niewiele, większość pochodzi z jednej lecznicy lub kliniki, a ich opisanie zajmuje czas specjalistów. W efekcie wiele opublikowanych modeli trenuje się i testuje na tym samym wąskim źródle i nigdy nie sprawdza na pacjentach z innych miejsc. Tę słabość, obok rozproszonych zbiorów danych i nieprzejrzystych algorytmów, wskazał niedawny <a href="ai-applications-in-veterinary-digital-health.html">przegląd systematyczny</a>.</p>
+<p>Dlatego liczy się każdy dobrze opisany otwarty zbiór. Wspólne dane pozwalają trenować modele na czymś więcej niż własne przypadki, porównywać je na tym samym teście i zobaczyć, gdzie zawodzą, zanim zaufa im lekarz. Poniżej siedem niedawno opublikowanych zbiorów, które warto znać: co zawierają, do czego byśmy ich użyli i jak je zdobyć. Obejmują obrazy, tekst kliniczny, EKG i mowę.</p>
 <h2><a href="https://zenodo.org/records/23762009" target="_blank" rel="noopener">VetXRay</a></h2>
 <p><strong>Co zawiera:</strong> 9882 zdjęcia rentgenowskie klatki piersiowej psów i kotów. Radiolog oznaczył na nich 17 zmian patologicznych i 5 cech jakości obrazu. W zestawie są też arkusz z etykietami, podział walidacyjny i notatnik do wczytywania danych.</p>
 <p><strong>Do czego byśmy go użyli:</strong> Do trenowania modelu, który wskazuje zmiany w klatce piersiowej albo ocenia, czy zdjęcie nadaje się do opisu. Etykiety dotyczą całego obrazu.</p>
